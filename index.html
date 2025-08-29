@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Vite + TS</title>
+  </head>
+  <body>
+    <h1>Devfinder</h1>
+    <form action="">
+      <input type="text" />
+      <button>Search</button>
+    </form>
+    <div>
+      <div class="ava">
+        <img src="" alt="" />
+      </div>
+
+      <div class="info">
+        <div>
+          <h3>{name}</h3>
+          <p>{joined}</p>
+        </div>
+        <p class="userName"></p>
+        <p class="bio"></p>
+        <div>
+          <ul>
+            <li>Repos <span id="repos"></span></li>
+            <li>Followers <span id="followers"></span></li>
+            <li>Following <span id="following"></span></li>
+          </ul>
+          <div>
+            <div>
+              <h3 id="location">location</h3>
+              <h3 id="link">Link</h3>
+            </div>
+            <div>
+              <h3>twitter</h3>
+              <h3>company</h3>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
